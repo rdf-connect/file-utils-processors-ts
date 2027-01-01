@@ -34,7 +34,7 @@
     "homepage": "https://github.com/rdf-connect/file-utils-processors-ts#readme",
     "dependencies": {
         "@rdfc/utils-js": "^1.0.1",
-        "adm-zip": "^0.6.1",
+        "adm-zip": "^0.7.2",
         "glob": "^13.0.7",
         "gunzip-maybe": "^1.4.2",
         "winston": "^3.19.0"
@@ -46,8 +46,8 @@
         "@types/adm-zip": "^0.6.0",
         "@types/n3": "^1.26.6",
         "@types/node": "^25.9.13",
-        "@typescript-eslint/eslint-plugin": "^8.77.0",
-        "@typescript-eslint/parser": "^8.77.0",
+        "@typescript-eslint/eslint-plugin": "^8.79.0",
+        "@typescript-eslint/parser": "^8.79.0",
         "@vitest/coverage-v8": "^4.1.12",
         "eslint": "^9.39.2",
         "eslint-config-prettier": "^10.2.0",
@@ -57,7 +57,7 @@
         "prettier": "^3.10.3",
         "rdf-lens": "^2.3.0",
         "ts-node": "^10.9.2",
-        "tsc-alias": "^1.9.12",
+        "tsc-alias": "^1.9.13",
         "typescript": "^5.9.3",
         "vite-tsconfig-paths": "^6.1.1",
         "vitest": "^4.1.12"
